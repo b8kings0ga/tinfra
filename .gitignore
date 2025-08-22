@@ -1,0 +1,4 @@
+# Ignore Terragrunt cache and related files
+.terragrunt-cache/
+terragrunt-debug.tfvars
+terragrunt-debug.log
